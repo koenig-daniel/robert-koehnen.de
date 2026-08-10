@@ -18,13 +18,16 @@
 Website für Robert Köhnen, Fantasy-Autor (Bruder des Nutzers).
 
 - `index.html` — Hauptseite (One-Pager): Hero, Autor-Bio, Serien, Einzelbände, Footer
-- `style.css` — Dark-Mode-Design, Gold-Akzente, Particle-Hintergrund
+- `style.css` — Dark-Mode-Design, Gold-Akzente, Particle-Hintergrund + Unterseiten-CSS-Klassen
 - `bio.md` — Autoren-Bio (Quelle für Website-Text)
 - `robert_koehnen.jpg` — Autorenfoto
 - `covers/` — 13 Buchcover-Bilder (JPG)
 - `fonts/` — Lokale WOFF2-Dateien (Playfair Display, Source Sans 3) — DSGVO-konform, kein Google CDN
 - `fonts.css` — @font-face-Deklarationen für lokale Fonts
 - `impressum.html` — Impressum nach § 5 TMG (Name, Adresse Erkrath, E-Mail)
+- `schule-der-abenddaemmerung/index.html` — Unterseite: Serienbeschreibung, FAQ, alle 7 Bände
+- `fluestern-im-zwielicht/index.html` — Unterseite: Serienbeschreibung, Figuren, FAQ, alle 4 Teile
+- `das-land-der-seele/index.html` — Unterseite: Buchbeschreibung, Figuren, FAQ
 
 ## Bücher
 
@@ -45,6 +48,7 @@ Amazon-Autorenseite: https://www.amazon.de/stores/Robert-K%C3%B6hnen/author/B0DG
 - **Buchkarten** — Cover oben (aspect-ratio 2/3), Info unten, Button "Bei Amazon"
 - **Keine externen Abhängigkeiten** — kein Framework, kein Build-Tool, plain HTML/CSS/JS, Fonts lokal
 - **Hosting** — GitHub Pages (Repo: koenig-daniel/robert-koehnen.de, öffentlich), Custom Domain robert-koehnen.de, HTTPS via Let's Encrypt
+- **Unterseiten-Struktur** — Unterordner mit `index.html` (z.B. `schule-der-abenddaemmerung/index.html`); Pfade relativ mit `../`; Nav-Name als `<a href="../">` statt `<span>`; Partikel-Script identisch kopieren; CSS-Klassen in `style.css` (`.hero--series`, `.prose-section`, `.spotlight`, `.faq-section`, `.charakter-grid`)
 
 ## Wichtige Regeln
 

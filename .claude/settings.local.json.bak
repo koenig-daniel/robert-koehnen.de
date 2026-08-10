@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/danie/.claude/projects/**)",
+      "Read(//c/Users/danie/OneDrive/.claude/projects/**)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(gh repo *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "WebFetch(domain:www.amazon.de)",
+      "WebSearch",
+      "WebFetch(domain:www.goodreads.com)",
+      "WebFetch(domain:www.thalia.de)",
+      "WebFetch(domain:webcache.googleusercontent.com)",
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:www.amazon.com)",
+      "Bash(npm create *)",
+      "PowerShell(cd c:\\\\dev\\\\robert-koehnen.de && npm create astro@latest . -- --template minimal --install --no-git --yes 2>&1)",
+      "PowerShell(Get-Command node, npm, pnpm, bun 2>&1)",
+      "Bash(git pull *)",
+      "Bash(cp .claude/settings.local.json .claude/settings.local.json.bak)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\danie\\OneDrive\\.claude\\projects\\c--dev-robert-koehnen-de\\memory"
+    ]
+  }
+}
