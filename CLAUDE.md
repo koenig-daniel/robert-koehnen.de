@@ -24,7 +24,8 @@ Website für Robert Köhnen, Fantasy-Autor (Bruder des Nutzers).
 - `covers/` — 13 Buchcover-Bilder (JPG)
 - `fonts/` — Lokale WOFF2-Dateien (Playfair Display, Source Sans 3) — DSGVO-konform, kein Google CDN
 - `fonts.css` — @font-face-Deklarationen für lokale Fonts
-- `impressum.html` — Impressum nach § 5 TMG (Name, Adresse Erkrath, E-Mail)
+- `impressum.html` — Impressum nach § 5 DDG (Name, Adresse Erkrath, E-Mail)
+- `datenschutz.html` — Datenschutzerklärung (GitHub-Pages-Hosting, lokale Fonts, keine Cookies/Tracking, Amazon-Links)
 - `schule-der-abenddaemmerung/index.html` — Unterseite: Serienbeschreibung, FAQ, alle 7 Bände
 - `fluestern-im-zwielicht/index.html` — Unterseite: Serienbeschreibung, Figuren, FAQ, alle 4 Teile
 - `das-land-der-seele/index.html` — Unterseite: Buchbeschreibung, Figuren, FAQ
@@ -55,6 +56,8 @@ Amazon-Autorenseite: https://www.amazon.de/stores/Robert-K%C3%B6hnen/author/B0DG
 - Kein Build-Schritt — direkt editierbare Dateien, kein npm, kein Bundler
 - Fonts NIE wieder auf Google CDN umstellen — `fonts.css` + `fonts/` sind die einzige Quelle
 - Cover-Dateinamen exakt beachten (Leerzeichen in einem Dateinamen: `Fluestern_im_Zwielicht_1_Der Meister_der_Flammen.jpg`)
+- `_end_session.ps1` prüft vor jedem Commit automatisch auf Google-Fonts-CDN-Referenzen (`fonts.googleapis.com`/`fonts.gstatic.com`) in allen HTML/CSS-Dateien und bricht Commit/Push ab, falls gefunden — Absicherung für die Aussage „keine Google Fonts" in `datenschutz.html`
+- Bei Änderungen an `impressum.html`/`datenschutz.html`: rechtlich relevante Angaben (Hosting-Anbieter, Verkaufskanal Amazon, Adresse) bleiben konkret benannt; reine Implementierungsdetails ohne Offenlegungspflicht (z. B. Schriftart-Namen) generisch halten, um Wartungsaufwand zu vermeiden
 
 ## Einrichtung (neuer Rechner)
 
