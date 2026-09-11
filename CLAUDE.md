@@ -21,7 +21,7 @@ Website für Robert Köhnen, Fantasy-Autor (Bruder des Nutzers).
 - `style.css` — Dark-Mode-Design, Gold-Akzente, Particle-Hintergrund + Unterseiten-CSS-Klassen
 - `bio.md` — Autoren-Bio (Quelle für Website-Text)
 - `robert_koehnen.jpg` — Autorenfoto
-- `covers/` — 13 Buchcover-Bilder (JPG)
+- `covers/` — 14 Buchcover-Bilder (JPG)
 - `fonts/` — Lokale WOFF2-Dateien (Playfair Display, Source Sans 3) — DSGVO-konform, kein Google CDN
 - `fonts.css` — @font-face-Deklarationen für lokale Fonts
 - `impressum.html` — Impressum nach § 5 DDG (Name, Adresse Erkrath, E-Mail)
@@ -33,8 +33,8 @@ Website für Robert Köhnen, Fantasy-Autor (Bruder des Nutzers).
 
 ## Bücher
 
-**Die Schule der Abenddämmerung** (7 Bände):
-Band 1–7: Abenddämmerung, Der Violette Mann, Schleichende Risse, Kalte Fronten, Glanz und Schatten, Hungrige Wellen, Unter falscher Sonne
+**Die Schule der Abenddämmerung** (8 Bände, abgeschlossen):
+Band 1–8: Abenddämmerung, Der Violette Mann, Schleichende Risse, Kalte Fronten, Glanz und Schatten, Hungrige Wellen, Unter falscher Sonne, Der letzte Schritt
 
 **Flüstern im Zwielicht** (4 Teile):
 Teil 1–4: Der Meister der Flammen, Das Land im Schnee, Der Verlassene Wald, Die Reise in die Schatten
